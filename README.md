@@ -65,7 +65,7 @@ These are the currently supported and planned to add support for APIs:
 | Danbooru                    | [Documentation](https://danbooru.donmai.us/wiki_pages/help:api)                     | ❌        |
 | Yandere                     | [Documentation](https://yande.re/help/api)                                          | ❌        |
 | Konachan                    | [Documentation](https://konachan.com/help/api)                                      | ❌        |
-| Waifu.im                    | [Documentation](https://waifu.im/)                                                  | ✅        |
+| Waifu.im                    | [Documentation](https://github.com/Waifu-im/waifu-api)                              | ✅        |
 | Catboys                     | [Documentation](https://catboys.com/api)                                            | ✅        |
 | Anime Character Database    | [Documentation](http://wiki.animecharactersdatabase.com/index.php?title=API_Access) | ❌        |
 | Nekos API                   | [Documentation](https://v1.nekosapi.com/docs/rest-api/endpoints)                    | ✅        |
@@ -128,6 +128,13 @@ You know what you want to do, but have no idea of what API will work for you? Th
     -   Fast response times
     -   Get all image's source
     -   Completely free
+-   Waifu.im
+    - Get random images from 20+ different categories
+    - Get many random images with a single API call
+    - Search for images by category, format and more
+    - SFW + NSFW
+    - Lot of self hosted forks
+    - Active community forks
 
 #### Facts
 
